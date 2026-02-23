@@ -16,7 +16,7 @@ calculator
 
 ## Packagist
 
-https://packagist.org/packages/Kornyshon/calculator
+https://packagist.org/packages/kornyshon/calculator
 
 ## Лицензия
 
